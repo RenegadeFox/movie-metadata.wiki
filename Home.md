@@ -19,16 +19,14 @@ So I decided to create my own program that would do this automatically. `movie-m
 
 # Table of Contents
 
-- [Installation]()
-    - [Global Installation]()
-    - [Local Installation]()
-- [Usage]()
-    - [What Does It Do]()
-    - [CLI Usage]()
-    - [Programmatic Usage]()
-- [Contributing]()
-- [Feature Requests]()
-- [Bug Reports]()
-- [Built With]()
-- [License]()
-- [Future Additions]()
+- [Installation](https://github.com/rootr/movie-metadata/wiki/Installation)
+- Usage
+    - [What Does It Do](https://github.com/rootr/movie-metadata/wiki/What-It-Does)
+    - [CLI Usage](https://github.com/rootr/movie-metadata/wiki/CLI-Usage)
+    - [Programmatic Usage](https://github.com/rootr/movie-metadata/wiki/Programmatic-Usage)
+- [Contributing](https://github.com/rootr/movie-metadata/wiki/Contributing)
+- [Feature Requests](https://github.com/rootr/movie-metadata/wiki/Feature-Request)
+- [Bug Reports](https://github.com/rootr/movie-metadata/wiki/Bug-Reports)
+- [Built With](https://github.com/rootr/movie-metadata/wiki/Built-With)
+- [License](https://github.com/rootr/movie-metadata/wiki/License)
+- [Future Additions](https://github.com/rootr/movie-metadata/wiki/Future-Additions)
