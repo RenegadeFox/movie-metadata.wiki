@@ -1,5 +1,3 @@
-# Submitting Bug Reports
-
 If you happen find a bug in `movie-metadata` and would like to report it, please include the following to help every understand what the bug is and how to reproduce it.
 
 ***
