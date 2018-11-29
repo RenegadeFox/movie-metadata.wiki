@@ -1,5 +1,3 @@
-# Installing
-
 `movie-metadata` is available via npm.
 
 It can be installed either locally (for programmatic implementation) or globally (for general usage).
