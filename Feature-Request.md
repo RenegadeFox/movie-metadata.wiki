@@ -1,3 +1,17 @@
 # Submitting Feature Requests
 
-Here is how you can submit feature requests for `mvoie-metadata`
+When submitting a feature request / enhancement please provide the following information to help everyone understand what you are requesting.
+
+***
+
+**Is your feature request related to a problem? Please describe.**
+A clear and concise description of what the problem is. Ex. I'm always frustrated when [...]
+
+**Describe the solution you'd like**
+A clear and concise description of what you want to happen.
+
+**Describe alternatives you've considered**
+A clear and concise description of any alternative solutions or features you've considered.
+
+**Additional context**
+Add any other context or screenshots about the feature request here.
