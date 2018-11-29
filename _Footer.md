@@ -1,2 +1,2 @@
 This project is licensed under the CC BY-NC 4.0 License - see the [LICENSE](LICENSE) file for details.
-`movie-metadata` is not affiliated or endorsed by [omdbapi.com](https://www.omdbapi.com) in any way. An [API Key](http://www.omdbapi.com/apikey.aspx) (free) must be obtained prior to using this module.
+`movie-metadata` is not affiliated or endorsed by [omdbapi.com](https://www.omdbapi.com) in any way. An [API Key](http://www.omdbapi.com/apikey.aspx) (free) must be obtained prior to using this project.
