@@ -115,6 +115,7 @@ This will run and create a new file `/movies/_2018Movies-metadata.json` which sh
     "Response": "True"
   },
   // ...
+]
 ```
 
 Now if there were any movies, from that list, that were not found on [omdb](https://www.omdbapi.com)'s API server, another file will be created `/movies/_2018Movies-notfound.json`. This file will contain an `Array` of all movies that were not found.
