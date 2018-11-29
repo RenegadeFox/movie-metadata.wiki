@@ -1,5 +1,3 @@
-# Submitting Feature Requests
-
 When submitting a feature request / enhancement please provide the following information to help everyone understand what you are requesting.
 
 ***
